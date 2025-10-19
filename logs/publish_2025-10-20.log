@@ -1,0 +1,1338 @@
+2025-10-20 00:37:54 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 00:37:56 - mercadolibre-publisher - INFO - Category MLB1182 has 12 children categories
+2025-10-20 00:50:09 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 00:50:11 - mercadolibre-publisher - INFO - Category MLB1182 has 12 children categories
+2025-10-20 00:56:59 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 00:57:03 - mercadolibre-publisher - INFO - Category MLB1182 has 12 children categories
+2025-10-20 00:57:07 - mercadolibre-publisher - INFO - Category MLB3022 has 8 children categories
+2025-10-20 02:39:27 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 02:39:33 - mercadolibre-publisher - INFO - Category MLB1648 has 19 children categories
+2025-10-20 02:39:39 - mercadolibre-publisher - INFO - Category MLB430687 has 4 children categories
+2025-10-20 03:17:06 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 03:17:10 - mercadolibre-publisher - INFO - Category MLB1574 has 12 children categories
+2025-10-20 03:17:13 - mercadolibre-publisher - INFO - Category MLB436380 has 20 children categories
+2025-10-20 03:17:16 - mercadolibre-publisher - INFO - Category MLB436389 has 15 children categories
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Processing product: cadeira-presidente
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 00:23:22 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/cadeira-presidente/products.yml
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 00:23:22 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 00:23:22 - mercadolibre-publisher - DEBUG - Found 3 items
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Found 8 image(s) in cadeira-presidente
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - All 8 images are valid
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Found 8 image(s) in cadeira-presidente
+2025-10-20 00:23:22 - mercadolibre-publisher - INFO - Uploading image: 0a2632d6-fa79-43b8-96ff-e93ae0003779.JPG
+2025-10-20 00:23:23 - mercadolibre-publisher - DEBUG - Image uploaded: 0a2632d6-fa79-43b8-96ff-e93ae0003779.JPG -> 685466-MLB95235987810_102025
+2025-10-20 00:23:23 - mercadolibre-publisher - INFO - Uploading image: 1e8563de-36b4-4d9c-ac46-2e369ef4a6ce.JPG
+2025-10-20 00:23:24 - mercadolibre-publisher - DEBUG - Image uploaded: 1e8563de-36b4-4d9c-ac46-2e369ef4a6ce.JPG -> 824155-MLB95235859500_102025
+2025-10-20 00:23:24 - mercadolibre-publisher - INFO - Uploading image: 272bbeed-18f0-454e-a637-1497543d2dcc.JPG
+2025-10-20 00:23:24 - mercadolibre-publisher - DEBUG - Image uploaded: 272bbeed-18f0-454e-a637-1497543d2dcc.JPG -> 968810-MLB95235741424_102025
+2025-10-20 00:23:24 - mercadolibre-publisher - INFO - Uploading image: 3697934c-87ea-476b-837f-138a62736e21.JPG
+2025-10-20 00:23:25 - mercadolibre-publisher - DEBUG - Image uploaded: 3697934c-87ea-476b-837f-138a62736e21.JPG -> 722697-MLB95673028141_102025
+2025-10-20 00:23:25 - mercadolibre-publisher - INFO - Uploading image: 418c62a8-affe-4954-bbd8-0fcf9c8395f7.JPG
+2025-10-20 00:23:26 - mercadolibre-publisher - DEBUG - Image uploaded: 418c62a8-affe-4954-bbd8-0fcf9c8395f7.JPG -> 617663-MLB95235741448_102025
+2025-10-20 00:23:26 - mercadolibre-publisher - INFO - Uploading image: 79a3b6b6-fa4a-497a-9664-ad4ac8dab765.JPG
+2025-10-20 00:23:27 - mercadolibre-publisher - DEBUG - Image uploaded: 79a3b6b6-fa4a-497a-9664-ad4ac8dab765.JPG -> 959823-MLB95672871971_102025
+2025-10-20 00:23:27 - mercadolibre-publisher - INFO - Uploading image: d7c6fd73-a249-45a2-85ec-da7008aa4f32.JPG
+2025-10-20 00:23:27 - mercadolibre-publisher - DEBUG - Image uploaded: d7c6fd73-a249-45a2-85ec-da7008aa4f32.JPG -> 787699-MLB95673117159_102025
+2025-10-20 00:23:27 - mercadolibre-publisher - INFO - Uploading image: fbd4e2f8-0521-47a4-96d7-0b04eefa77fb.JPG
+2025-10-20 00:23:28 - mercadolibre-publisher - DEBUG - Image uploaded: fbd4e2f8-0521-47a4-96d7-0b04eefa77fb.JPG -> 626129-MLB95672999237_102025
+2025-10-20 00:23:28 - mercadolibre-publisher - INFO - Successfully uploaded 8/8 images
+2025-10-20 00:23:28 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 00:23:28 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - ✓ Product published successfully!
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO -   Item ID: MLB5825208120
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO -   URL: https://www.mercadolivre.com.br/p/MLB5825208120
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO -   ✓ Published: 1
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - Images uploaded: 8
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 00:23:30 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 03:33:07 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 03:33:10 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 03:33:13 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 03:40:00 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 03:40:04 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 03:40:08 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 03:41:45 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 03:42:12 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 03:49:46 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 03:49:49 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 03:49:52 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 03:55:45 - mercadolibre-publisher - INFO - Fetched 32 top-level categories for site MLB
+2025-10-20 03:55:49 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 03:55:52 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 04:09:06 - mercadolibre-publisher - INFO - Category MLB1000 has 15 children categories
+2025-10-20 04:09:09 - mercadolibre-publisher - INFO - Category MLB3835 has 28 children categories
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - Processing product: products
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:28:25 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/schema.yml
+2025-10-20 01:28:25 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Invalid configuration:
+  Missing required field: title
+  Missing required field: price
+  Missing required field: available_quantity
+  Missing required field: condition
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO -   - products: ✗ Failed to publish product: Invalid configuration:
+  Missing required field: title
+  Missing required field: price
+  Missing required field: available_quantity
+  Missing required field: condition
+2025-10-20 01:28:25 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:29:29 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:29:29 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:29:29 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO -   - jbl_fone_branco: ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 01:29:29 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:30:03 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:30:03 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:30:03 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:30:03 - mercadolibre-publisher - ERROR - Failed to get user items: 401 Client Error: Unauthorized for url: https://api.mercadolibre.com/users/126659200/items/search?limit=1000
+2025-10-20 01:30:03 - mercadolibre-publisher - DEBUG - Found 0 items
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:30:03 - mercadolibre-publisher - WARNING - No images found in jbl_fone_branco
+2025-10-20 01:30:03 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: No images found in product directory
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO -   - Unknown: Failed to get user items: 401 Client Error: Unauthorized for url: https://api.mercadolibre.com/users/126659200/items/search?limit=1000
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO -   - jbl_fone_branco: ✗ Failed to publish product: No images found in product directory
+2025-10-20 01:30:03 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:31:17 - mercadolibre-publisher - INFO - Access token refreshed successfully
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:31:20 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:31:20 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:31:20 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:31:20 - mercadolibre-publisher - DEBUG - Found 3 items
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:31:20 - mercadolibre-publisher - WARNING - No images found in jbl_fone_branco
+2025-10-20 01:31:20 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: No images found in product directory
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO -   - jbl_fone_branco: ✗ Failed to publish product: No images found in product directory
+2025-10-20 01:31:20 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:31:42 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:31:42 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:31:42 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:31:42 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:31:42 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:31:42 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:31:42 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:31:43 - mercadolibre-publisher - DEBUG - Found 3 items
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - Found 3 image(s) in jbl_fone_branco
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - All 3 images are valid
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - Found 3 image(s) in jbl_fone_branco
+2025-10-20 01:31:43 - mercadolibre-publisher - INFO - Uploading image: 303173f3-1fa8-4e8a-9460-6b8319eb5485.JPG
+2025-10-20 01:31:44 - mercadolibre-publisher - DEBUG - Image uploaded: 303173f3-1fa8-4e8a-9460-6b8319eb5485.JPG -> 684060-MLB95240646398_102025
+2025-10-20 01:31:44 - mercadolibre-publisher - INFO - Uploading image: 3f204170-af4c-422f-8e6b-959a4ab0e622.JPG
+2025-10-20 01:31:44 - mercadolibre-publisher - DEBUG - Image uploaded: 3f204170-af4c-422f-8e6b-959a4ab0e622.JPG -> 718212-MLB95240646418_102025
+2025-10-20 01:31:44 - mercadolibre-publisher - INFO - Uploading image: 8e729d86-bc01-46cd-b8fa-2d0c146dbd4e.JPG
+2025-10-20 01:31:45 - mercadolibre-publisher - DEBUG - Image uploaded: 8e729d86-bc01-46cd-b8fa-2d0c146dbd4e.JPG -> 895446-MLB95240587678_102025
+2025-10-20 01:31:45 - mercadolibre-publisher - INFO - Successfully uploaded 3/3 images
+2025-10-20 01:31:45 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 01:31:45 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 01:31:47 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:47 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:31:47 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 01:31:49 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:49 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:31:49 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 01:31:53 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:53 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    },
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:31:53 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    },
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR - API request failed after 3 retries: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR - Item creation failed with details:
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR -   Message: Validation error
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR -   Cause: [{'department': 'supply', 'cause_id': 7810, 'type': 'error', 'code': 'item.attribute.missing_conditional_required', 'references': ['item.attributes'], 'message': "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."}, {'department': 'items', 'cause_id': 410, 'type': 'error', 'code': 'item.warranty.not_updatable', 'references': ['item.warranty'], 'message': 'Warranty field is deprecated and cannot be updated.'}]
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR -   Error: validation_error
+2025-10-20 01:31:58 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Validation error
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - Images uploaded: 3
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO -   ... and 9 more errors
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 01:31:58 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:34:26 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:34:26 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:34:26 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:34:26 - mercadolibre-publisher - DEBUG - Found 3 items
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Found 3 image(s) in jbl_fone_branco
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - All 3 images are valid
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Found 3 image(s) in jbl_fone_branco
+2025-10-20 01:34:26 - mercadolibre-publisher - INFO - Uploading image: 303173f3-1fa8-4e8a-9460-6b8319eb5485.JPG
+2025-10-20 01:34:27 - mercadolibre-publisher - DEBUG - Image uploaded: 303173f3-1fa8-4e8a-9460-6b8319eb5485.JPG -> 764134-MLB95240590908_102025
+2025-10-20 01:34:27 - mercadolibre-publisher - INFO - Uploading image: 3f204170-af4c-422f-8e6b-959a4ab0e622.JPG
+2025-10-20 01:34:28 - mercadolibre-publisher - DEBUG - Image uploaded: 3f204170-af4c-422f-8e6b-959a4ab0e622.JPG -> 622580-MLB95240590930_102025
+2025-10-20 01:34:28 - mercadolibre-publisher - INFO - Uploading image: 8e729d86-bc01-46cd-b8fa-2d0c146dbd4e.JPG
+2025-10-20 01:34:29 - mercadolibre-publisher - DEBUG - Image uploaded: 8e729d86-bc01-46cd-b8fa-2d0c146dbd4e.JPG -> 877542-MLB95240444056_102025
+2025-10-20 01:34:29 - mercadolibre-publisher - INFO - Successfully uploaded 3/3 images
+2025-10-20 01:34:29 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 01:34:29 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 01:34:30 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:30 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:34:30 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 01:34:33 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:33 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:34:33 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 01:34:36 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:36 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:34:36 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - ✓ Product published successfully!
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   Item ID: MLB4262183739
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   URL: https://www.mercadolivre.com.br/p/MLB4262183739
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   ✓ Published: 1
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - Images uploaded: 3
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "supply",
+      "cause_id": 7810,
+      "type": "error",
+      "code": "item.attribute.missing_conditional_required",
+      "references": [
+        "item.attributes"
+      ],
+      "message": "The attributes [GTIN] are required for category [MLB196208]. Check the attribute is present in the attributes list or in all variation's attributes_combination or attributes."
+    }
+  ]
+}
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO -   ... and 1 more errors
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 01:34:42 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:35:25 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:35:25 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:35:25 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:35:25 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 01:35:25 - mercadolibre-publisher - WARNING - Duplicate found: JBL Fone de Ouvido Sem Fio Over-Ear Branco - Som Premium
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO -   Existing item ID: MLB4262183739
+2025-10-20 01:35:25 - mercadolibre-publisher - WARNING - ⊘ Product skipped: SKIP - Product already exists with nearly identical title
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Duplicate found - skipping in batch mode
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO -   ⊘ Skipped: 1
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - Duplicates found: 1
+2025-10-20 01:35:25 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:37:12 - mercadolibre-publisher - INFO - Category MLB5726 has 8 children categories
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 04:37:27 - mercadolibre-publisher - DEBUG - Loaded configuration from /app/products/aspirador_portatil_polishop/product.yml
+2025-10-20 04:37:27 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO -   - aspirador_portatil_polishop: ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 04:37:27 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 04:38:06 - mercadolibre-publisher - DEBUG - Loaded configuration from /app/products/aspirador_portatil_polishop/product.yml
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 04:38:06 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 04:38:06 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 04:38:06 - mercadolibre-publisher - WARNING - No images found in aspirador_portatil_polishop
+2025-10-20 04:38:06 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: No images found in product directory
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO -   - aspirador_portatil_polishop: ✗ Failed to publish product: No images found in product directory
+2025-10-20 04:38:06 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:39:14 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:39:14 - mercadolibre-publisher - INFO - Processing product: jbl_fone_branco
+2025-10-20 01:39:14 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:39:14 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/jbl_fone_branco/products.yml
+2025-10-20 01:39:14 - mercadolibre-publisher - WARNING - Listing type 'gold' may not be valid
+2025-10-20 01:39:14 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:39:14 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:39:15 - mercadolibre-publisher - WARNING - 
+Operation cancelled by user
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:39:15 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:39:18 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:39:18 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 01:39:18 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:39:18 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/aspirador_portatil_polishop/product.yml
+2025-10-20 01:39:18 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:39:18 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:39:19 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - All 5 images are valid
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Uploading image: 161142bf-be40-41e4-a676-7a1f2102b902.JPG
+2025-10-20 01:39:19 - mercadolibre-publisher - DEBUG - Image uploaded: 161142bf-be40-41e4-a676-7a1f2102b902.JPG -> 943353-MLB95240945956_102025
+2025-10-20 01:39:19 - mercadolibre-publisher - INFO - Uploading image: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG
+2025-10-20 01:39:20 - mercadolibre-publisher - DEBUG - Image uploaded: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG -> 882879-MLB95677832269_102025
+2025-10-20 01:39:20 - mercadolibre-publisher - INFO - Uploading image: 9165a835-a406-4322-89e5-9771b8c8670d.JPG
+2025-10-20 01:39:21 - mercadolibre-publisher - DEBUG - Image uploaded: 9165a835-a406-4322-89e5-9771b8c8670d.JPG -> 740657-MLB95677900511_102025
+2025-10-20 01:39:21 - mercadolibre-publisher - INFO - Uploading image: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG
+2025-10-20 01:39:22 - mercadolibre-publisher - DEBUG - Image uploaded: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG -> 833560-MLB95677949595_102025
+2025-10-20 01:39:22 - mercadolibre-publisher - INFO - Uploading image: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG
+2025-10-20 01:39:22 - mercadolibre-publisher - DEBUG - Image uploaded: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG -> 893138-MLB95677949605_102025
+2025-10-20 01:39:22 - mercadolibre-publisher - INFO - Successfully uploaded 5/5 images
+2025-10-20 01:39:22 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 01:39:22 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 01:39:24 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:24 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:39:24 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 01:39:26 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:26 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    },
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 01:39:26 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 01:39:30 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:30 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:39:30 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 01:39:34 - mercadolibre-publisher - WARNING - 
+Operation cancelled by user
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - Images uploaded: 5
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    },
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    }
+  ]
+}
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 410,
+      "type": "error",
+      "code": "item.warranty.not_updatable",
+      "references": [
+        "item.warranty"
+      ],
+      "message": "Warranty field is deprecated and cannot be updated."
+    },
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO -   ... and 1 more errors
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 01:39:34 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:47:59 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/aspirador_portatil_polishop/product.yml
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:47:59 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:47:59 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - All 5 images are valid
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:47:59 - mercadolibre-publisher - INFO - Uploading image: 161142bf-be40-41e4-a676-7a1f2102b902.JPG
+2025-10-20 01:48:00 - mercadolibre-publisher - DEBUG - Image uploaded: 161142bf-be40-41e4-a676-7a1f2102b902.JPG -> 960801-MLB95241128440_102025
+2025-10-20 01:48:00 - mercadolibre-publisher - INFO - Uploading image: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG
+2025-10-20 01:48:01 - mercadolibre-publisher - DEBUG - Image uploaded: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG -> 905432-MLB95241118538_102025
+2025-10-20 01:48:01 - mercadolibre-publisher - INFO - Uploading image: 9165a835-a406-4322-89e5-9771b8c8670d.JPG
+2025-10-20 01:48:01 - mercadolibre-publisher - DEBUG - Image uploaded: 9165a835-a406-4322-89e5-9771b8c8670d.JPG -> 985706-MLB95241147864_102025
+2025-10-20 01:48:02 - mercadolibre-publisher - INFO - Uploading image: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG
+2025-10-20 01:48:02 - mercadolibre-publisher - DEBUG - Image uploaded: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG -> 651368-MLB95241147872_102025
+2025-10-20 01:48:02 - mercadolibre-publisher - INFO - Uploading image: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG
+2025-10-20 01:48:03 - mercadolibre-publisher - DEBUG - Image uploaded: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG -> 924691-MLB95241147890_102025
+2025-10-20 01:48:03 - mercadolibre-publisher - INFO - Successfully uploaded 5/5 images
+2025-10-20 01:48:03 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 01:48:03 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 01:48:04 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:04 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Couldn't obtain a valid item condition mapping from ITEM_CONDITION attribute. Please provide a value_id.",
+  "error": "item.attributes.condition.invalid",
+  "status": 400,
+  "cause": []
+}
+2025-10-20 01:48:04 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 01:48:07 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:07 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Couldn't obtain a valid item condition mapping from ITEM_CONDITION attribute. Please provide a value_id.",
+  "error": "item.attributes.condition.invalid",
+  "status": 400,
+  "cause": []
+}
+2025-10-20 01:48:07 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 01:48:10 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:10 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Couldn't obtain a valid item condition mapping from ITEM_CONDITION attribute. Please provide a value_id.",
+  "error": "item.attributes.condition.invalid",
+  "status": 400,
+  "cause": []
+}
+2025-10-20 01:48:10 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 01:48:14 - mercadolibre-publisher - WARNING - 
+Operation cancelled by user
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - Images uploaded: 5
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Couldn't obtain a valid item condition mapping from ITEM_CONDITION attribute. Please provide a value_id.",
+  "error": "item.attributes.condition.invalid",
+  "status": 400,
+  "cause": []
+}
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Couldn't obtain a valid item condition mapping from ITEM_CONDITION attribute. Please provide a value_id.",
+  "error": "item.attributes.condition.invalid",
+  "status": 400,
+  "cause": []
+}
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO -   ... and 1 more errors
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 01:48:14 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 01:48:28 - mercadolibre-publisher - DEBUG - Loaded configuration from /Users/patrickbassut/Programming/revendei/products/aspirador_portatil_polishop/product.yml
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 01:48:28 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 01:48:28 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - All 5 images are valid
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 01:48:28 - mercadolibre-publisher - INFO - Uploading image: 161142bf-be40-41e4-a676-7a1f2102b902.JPG
+2025-10-20 01:48:29 - mercadolibre-publisher - DEBUG - Image uploaded: 161142bf-be40-41e4-a676-7a1f2102b902.JPG -> 621888-MLB95241108988_102025
+2025-10-20 01:48:29 - mercadolibre-publisher - INFO - Uploading image: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG
+2025-10-20 01:48:30 - mercadolibre-publisher - DEBUG - Image uploaded: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG -> 709781-MLB95241128872_102025
+2025-10-20 01:48:30 - mercadolibre-publisher - INFO - Uploading image: 9165a835-a406-4322-89e5-9771b8c8670d.JPG
+2025-10-20 01:48:30 - mercadolibre-publisher - DEBUG - Image uploaded: 9165a835-a406-4322-89e5-9771b8c8670d.JPG -> 827585-MLB95678307887_102025
+2025-10-20 01:48:30 - mercadolibre-publisher - INFO - Uploading image: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG
+2025-10-20 01:48:31 - mercadolibre-publisher - DEBUG - Image uploaded: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG -> 891029-MLB95241020944_102025
+2025-10-20 01:48:31 - mercadolibre-publisher - INFO - Uploading image: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG
+2025-10-20 01:48:32 - mercadolibre-publisher - DEBUG - Image uploaded: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG -> 601669-MLB95678307903_102025
+2025-10-20 01:48:32 - mercadolibre-publisher - INFO - Successfully uploaded 5/5 images
+2025-10-20 01:48:32 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 01:48:32 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 01:48:34 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:34 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "shipping",
+      "cause_id": 4053,
+      "type": "warning",
+      "code": "shipping.lost_me1_by_user",
+      "references": [
+        "user.shipping_preferences.modes"
+      ],
+      "message": "User has not mode me1"
+    },
+    {
+      "department": "shipping",
+      "cause_id": 4056,
+      "type": "warning",
+      "code": "shipping.lost_me2_by_catalog",
+      "references": [
+        "catalog.shipping_preferences.modes"
+      ],
+      "message": "Catalog has not mode me2"
+    },
+    {
+      "department": "items",
+      "cause_id": 126,
+      "type": "error",
+      "code": "item.category_id.invalid",
+      "references": [
+        "item.category_id"
+      ],
+      "message": "Is not allowed to post in category MLB438284. Make sure you're posting in a leaf category"
+    }
+  ]
+}
+2025-10-20 01:48:34 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 01:48:36 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:36 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "shipping",
+      "cause_id": 4053,
+      "type": "warning",
+      "code": "shipping.lost_me1_by_user",
+      "references": [
+        "user.shipping_preferences.modes"
+      ],
+      "message": "User has not mode me1"
+    },
+    {
+      "department": "shipping",
+      "cause_id": 4056,
+      "type": "warning",
+      "code": "shipping.lost_me2_by_catalog",
+      "references": [
+        "catalog.shipping_preferences.modes"
+      ],
+      "message": "Catalog has not mode me2"
+    },
+    {
+      "department": "items",
+      "cause_id": 126,
+      "type": "error",
+      "code": "item.category_id.invalid",
+      "references": [
+        "item.category_id"
+      ],
+      "message": "Is not allowed to post in category MLB438284. Make sure you're posting in a leaf category"
+    }
+  ]
+}
+2025-10-20 01:48:36 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 01:48:39 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:39 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "shipping",
+      "cause_id": 4056,
+      "type": "warning",
+      "code": "shipping.lost_me2_by_catalog",
+      "references": [
+        "catalog.shipping_preferences.modes"
+      ],
+      "message": "Catalog has not mode me2"
+    },
+    {
+      "department": "items",
+      "cause_id": 126,
+      "type": "error",
+      "code": "item.category_id.invalid",
+      "references": [
+        "item.category_id"
+      ],
+      "message": "Is not allowed to post in category MLB438284. Make sure you're posting in a leaf category"
+    },
+    {
+      "department": "shipping",
+      "cause_id": 4053,
+      "type": "warning",
+      "code": "shipping.lost_me1_by_user",
+      "references": [
+        "user.shipping_preferences.modes"
+      ],
+      "message": "User has not mode me1"
+    }
+  ]
+}
+2025-10-20 01:48:39 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 01:48:42 - mercadolibre-publisher - WARNING - 
+Operation cancelled by user
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - Images uploaded: 5
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "shipping",
+      "cause_id": 4053,
+      "type": "warning",
+      "code": "shipping.lost_me1_by_user",
+      "references": [
+        "user.shipping_preferences.modes"
+      ],
+      "message": "User has not mode me1"
+    },
+    {
+      "department": "shipping",
+      "cause_id": 4056,
+      "type": "warning",
+      "code": "shipping.lost_me2_by_catalog",
+      "references": [
+        "catalog.shipping_preferences.modes"
+      ],
+      "message": "Catalog has not mode me2"
+    },
+    {
+      "department": "items",
+      "cause_id": 126,
+      "type": "error",
+      "code": "item.category_id.invalid",
+      "references": [
+        "item.category_id"
+      ],
+      "message": "Is not allowed to post in category MLB438284. Make sure you're posting in a leaf category"
+    }
+  ]
+}
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "shipping",
+      "cause_id": 4053,
+      "type": "warning",
+      "code": "shipping.lost_me1_by_user",
+      "references": [
+        "user.shipping_preferences.modes"
+      ],
+      "message": "User has not mode me1"
+    },
+    {
+      "department": "shipping",
+      "cause_id": 4056,
+      "type": "warning",
+      "code": "shipping.lost_me2_by_catalog",
+      "references": [
+        "catalog.shipping_preferences.modes"
+      ],
+      "message": "Catalog has not mode me2"
+    },
+    {
+      "department": "items",
+      "cause_id": 126,
+      "type": "error",
+      "code": "item.category_id.invalid",
+      "references": [
+        "item.category_id"
+      ],
+      "message": "Is not allowed to post in category MLB438284. Make sure you're posting in a leaf category"
+    }
+  ]
+}
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO -   ... and 1 more errors
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 01:48:42 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:52:20 - mercadolibre-publisher - INFO - Category MLB438284 has 3 children categories
+2025-10-20 04:52:22 - mercadolibre-publisher - INFO - Category MLB438286 has 12 children categories
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 04:53:26 - mercadolibre-publisher - DEBUG - Loaded configuration from /app/products/aspirador_portatil_polishop/product.yml
+2025-10-20 04:53:26 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - Images uploaded: 0
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO -   - aspirador_portatil_polishop: ✗ Failed to publish product: Invalid configuration:
+  Title must be 60 characters or less
+2025-10-20 04:53:26 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:54:16 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 04:54:16 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 04:54:16 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 04:54:16 - mercadolibre-publisher - DEBUG - Loaded configuration from /app/products/aspirador_portatil_polishop/product.yml
+2025-10-20 04:54:16 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 04:54:16 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 04:54:17 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - All 5 images are valid
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 04:54:17 - mercadolibre-publisher - INFO - Uploading image: 161142bf-be40-41e4-a676-7a1f2102b902.JPG
+2025-10-20 04:54:18 - mercadolibre-publisher - DEBUG - Image uploaded: 161142bf-be40-41e4-a676-7a1f2102b902.JPG -> 867867-MLB95678526281_102025
+2025-10-20 04:54:18 - mercadolibre-publisher - INFO - Uploading image: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG
+2025-10-20 04:54:18 - mercadolibre-publisher - DEBUG - Image uploaded: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG -> 935532-MLB95241298168_102025
+2025-10-20 04:54:18 - mercadolibre-publisher - INFO - Uploading image: 9165a835-a406-4322-89e5-9771b8c8670d.JPG
+2025-10-20 04:54:19 - mercadolibre-publisher - DEBUG - Image uploaded: 9165a835-a406-4322-89e5-9771b8c8670d.JPG -> 951731-MLB95241134352_102025
+2025-10-20 04:54:19 - mercadolibre-publisher - INFO - Uploading image: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG
+2025-10-20 04:54:20 - mercadolibre-publisher - DEBUG - Image uploaded: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG -> 964749-MLB95241288316_102025
+2025-10-20 04:54:20 - mercadolibre-publisher - INFO - Uploading image: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG
+2025-10-20 04:54:21 - mercadolibre-publisher - DEBUG - Image uploaded: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG -> 886375-MLB95678526307_102025
+2025-10-20 04:54:21 - mercadolibre-publisher - INFO - Successfully uploaded 5/5 images
+2025-10-20 04:54:21 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 04:54:21 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 04:54:22 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:22 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:22 - mercadolibre-publisher - WARNING - Request failed, retrying in 1 seconds...
+2025-10-20 04:54:25 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:25 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:25 - mercadolibre-publisher - WARNING - Request failed, retrying in 2 seconds...
+2025-10-20 04:54:28 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:28 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:28 - mercadolibre-publisher - WARNING - Request failed, retrying in 4 seconds...
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR - 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR - Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR - API request failed after 3 retries: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR - Item creation failed with details:
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR -   Message: Validation error
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR -   Cause: [{'department': 'items', 'cause_id': 139, 'type': 'error', 'code': 'sale_term.not_exist', 'references': ['item.sale_terms[0].sale_term_id'], 'message': 'Sale term CONDITION does not exist in category'}]
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR -   Error: validation_error
+2025-10-20 04:54:33 - mercadolibre-publisher - ERROR - ✗ Failed to publish product: Validation error
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   ✓ Published: 0
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   ✗ Failed: 1
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - Images uploaded: 5
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - 
+Errors encountered:
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   - Unknown: Error details: {
+  "message": "Validation error",
+  "error": "validation_error",
+  "status": 400,
+  "cause": [
+    {
+      "department": "items",
+      "cause_id": 139,
+      "type": "error",
+      "code": "sale_term.not_exist",
+      "references": [
+        "item.sale_terms[0].sale_term_id"
+      ],
+      "message": "Sale term CONDITION does not exist in category"
+    }
+  ]
+}
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   - Unknown: 400 Client Error: Bad Request for url: https://api.mercadolibre.com/items
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO -   ... and 9 more errors
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - Check log file for complete details
+2025-10-20 04:54:33 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:55:12 - mercadolibre-publisher - INFO - ==================================================
+2025-10-20 04:55:12 - mercadolibre-publisher - INFO - Processing product: aspirador_portatil_polishop
+2025-10-20 04:55:12 - mercadolibre-publisher - INFO - Loading product configuration...
+2025-10-20 04:55:12 - mercadolibre-publisher - DEBUG - Loaded configuration from /app/products/aspirador_portatil_polishop/product.yml
+2025-10-20 04:55:12 - mercadolibre-publisher - INFO - Checking for duplicates...
+2025-10-20 04:55:12 - mercadolibre-publisher - DEBUG - Fetching user's items...
+2025-10-20 04:55:13 - mercadolibre-publisher - DEBUG - Found 4 items
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Validating product images...
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - All 5 images are valid
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Uploading product images...
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Found 5 image(s) in aspirador_portatil_polishop
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Uploading image: 161142bf-be40-41e4-a676-7a1f2102b902.JPG
+2025-10-20 04:55:13 - mercadolibre-publisher - DEBUG - Image uploaded: 161142bf-be40-41e4-a676-7a1f2102b902.JPG -> 814455-MLB95241250272_102025
+2025-10-20 04:55:13 - mercadolibre-publisher - INFO - Uploading image: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG
+2025-10-20 04:55:14 - mercadolibre-publisher - DEBUG - Image uploaded: 22d5ba14-9db1-46d9-bc76-bce2ab6102a8.JPG -> 687534-MLB95241289162_102025
+2025-10-20 04:55:14 - mercadolibre-publisher - INFO - Uploading image: 9165a835-a406-4322-89e5-9771b8c8670d.JPG
+2025-10-20 04:55:15 - mercadolibre-publisher - DEBUG - Image uploaded: 9165a835-a406-4322-89e5-9771b8c8670d.JPG -> 872721-MLB95678665025_102025
+2025-10-20 04:55:15 - mercadolibre-publisher - INFO - Uploading image: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG
+2025-10-20 04:55:15 - mercadolibre-publisher - DEBUG - Image uploaded: f5cab40c-f6ea-4e02-a1ac-954ec799ae94.JPG -> 865227-MLB95678556319_102025
+2025-10-20 04:55:15 - mercadolibre-publisher - INFO - Uploading image: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG
+2025-10-20 04:55:16 - mercadolibre-publisher - DEBUG - Image uploaded: fac2d40e-ebe8-413f-80af-a98a6978daf0.JPG -> 820702-MLB95241250326_102025
+2025-10-20 04:55:16 - mercadolibre-publisher - INFO - Successfully uploaded 5/5 images
+2025-10-20 04:55:16 - mercadolibre-publisher - INFO - Preparing item data...
+2025-10-20 04:55:17 - mercadolibre-publisher - INFO - Publishing product...
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - ✓ Product published successfully!
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO -   Item ID: MLB5825394120
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO -   URL: https://www.mercadolivre.com.br/p/MLB5825394120
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - 
+============================================================
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - PUBLISHING SUMMARY
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - ============================================================
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - Products processed: 1
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO -   ✓ Published: 1
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO -   ✗ Failed: 0
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO -   ⊘ Skipped: 0
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - Images uploaded: 5
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - Duplicates found: 0
+2025-10-20 04:55:18 - mercadolibre-publisher - INFO - ============================================================

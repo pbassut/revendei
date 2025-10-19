@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__personal__context7__resolve-library-id",
+      "mcp__personal__context7__get-library-docs"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "personal"
+  ]
+}

@@ -1,0 +1,74 @@
+version: "1.0"
+schema_name: "MercadoLibre Product Configuration Schema"
+
+# ============================
+# REQUIRED FIELDS
+# ============================
+
+title: "Aspirador Portátil Handheld Polishop com Cabo"
+
+price: 89.90
+
+available_quantity: 1
+
+condition: used
+
+# ============================
+# OPTIONAL FIELDS
+# ============================
+
+description: |
+  Aspirador portátil handheld da marca Polishop em ótimo estado de funcionamento!
+  
+  Um equipamento prático e eficiente para limpeza rápida de superfícies, sofás, carros e cantos da casa.
+  
+  **Características principais:**
+  - Design ergonômico e compacto
+  - Fácil manejo com alça confortável
+  - Cabo com comprimento adequado para alcance
+  - Dois botões de controle na parte superior (velocidade/intensidade)
+  - Indicadores luminosos em LED amarelo para status operacional
+  - Display LCD integrado para visualizar informações
+  - Estrutura robusta em plástico resistente
+  - Cores: Preto e cinza
+  - Voltagem: 127V/220V (verifique compatibilidade na sua região)
+  
+  **Funcionamento:**
+  - Totalmente testado e funcionando perfeitamente
+  - Pronto para usar, basta plugar na tomada
+  
+  **Acessórios inclusos:**
+  - Aspirador com cabo
+  - Pronto para limpeza imediata
+  
+  **Condição:**
+  - Seminovo/Usado
+  - Sem defeitos visíveis
+  - Manutenido em boas condições
+  - Sem garantia
+  
+  Ideal para quem busca um aspirador portátil com bom custo-benefício para limpeza do dia a dia!
+  
+  **Observações:**
+  - Produto sem embalagem original
+  - Produto não inclui acessórios adicionais além do cabo
+  - Venda no estado apresentado nas fotos
+
+listing_type_id: free
+
+category_id: MLB4337
+
+attributes:
+  - id: BRAND
+    value_name: Polishop
+  - id: MODEL
+    value_name: Aspirador Portátil Handheld
+  - id: EMPTY_GTIN_REASON
+    value_id: "17055160"
+
+shipping:
+  mode: me1
+  free_shipping: false
+  local_pickup: true
+
+accepts_mercadopago: true

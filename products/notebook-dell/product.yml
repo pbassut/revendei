@@ -1,0 +1,71 @@
+# Notebook Dell Configuration
+
+# Required Fields
+title: "Notebook Dell Inspiron 15 3000 i5 8GB RAM 256GB SSD"
+price: 3199.90
+available_quantity: 2
+condition: new
+
+# Optional Fields
+description: |
+  Notebook Dell Inspiron 15 3000 - Perfeito para trabalho e estudo!
+
+  Especificações Técnicas:
+  - Processador: Intel Core i5 11ª Geração
+  - Memória RAM: 8GB DDR4
+  - Armazenamento: SSD 256GB NVMe
+  - Tela: 15.6" Full HD (1920x1080)
+  - Placa de Vídeo: Intel Iris Xe Graphics
+  - Sistema Operacional: Windows 11 Home
+
+  Características:
+  - Teclado numérico integrado
+  - Webcam HD com microfone
+  - Wi-Fi 6 e Bluetooth 5.0
+  - Múltiplas portas USB
+  - Leitor de cartão SD
+  - Bateria de longa duração
+
+  Ideal para:
+  - Trabalho remoto
+  - Estudos e pesquisas
+  - Entretenimento e streaming
+  - Tarefas do dia a dia
+
+listing_type_id: gold_special
+
+# Product Attributes
+attributes:
+  - id: BRAND
+    value_name: Dell
+  - id: MODEL
+    value_name: Inspiron 15 3000
+  - id: PROCESSOR_TYPE
+    value_name: Intel Core i5
+  - id: RAM
+    value_name: 8 GB
+  - id: STORAGE_TYPE
+    value_name: SSD
+  - id: SSD_CAPACITY
+    value_name: 256 GB
+  - id: SCREEN_SIZE
+    value_name: 15.6 polegadas
+  - id: OPERATING_SYSTEM
+    value_name: Windows 11 Home
+  - id: COLOR
+    value_name: Prata
+
+# Shipping
+shipping:
+  mode: me2
+  free_shipping: true
+  local_pickup: true
+
+# Sale Terms
+sale_terms:
+  - id: WARRANTY_TYPE
+    value_name: Garantia de fábrica
+  - id: WARRANTY_TIME
+    value_name: 1 ano
+
+accepts_mercadopago: true

@@ -1,0 +1,97 @@
+title: "Teclado Musical Yamaha Portable Grand DGX Prata"
+price: 1899.90
+available_quantity: 1
+condition: used
+
+description: |
+  Teclado Musical Yamaha Portable Grand DGX em excelente estado de conservação.
+
+  Instrumento de qualidade profissional ideal para músicos, estudantes e entusiastas que buscam um teclado versátil e completo!
+
+  Características principais:
+  - Marca renomada Yamaha - referência mundial em instrumentos musicais
+  - 88 teclas em tamanho padrão para experiência autêntica de piano
+  - Display LCD central para fácil navegação e controle
+  - Recursos educacionais com função "Repeat & Learn" e "Performance Assistant"
+  - Alto-falantes estéreo integrados para som potente e envolvente
+  - Múltiplos controles de ritmo, tempo e acompanhamento automático
+  - Portable Grand ideal para apresentações e estúdio
+
+  Incluído no pacote:
+  - Teclado Yamaha Portable Grand DGX
+  - Pedal sustain Daphon
+  - Cabo de alimentação
+  - Capa protetora acolchoada preta
+
+  Conectividade:
+  - Entrada para microfone
+  - Saída para fones de ouvido
+  - Conexões MIDI para integração com equipamentos externos
+
+  Estado do produto:
+  Usado em bom estado. Produto testado e 100% funcional. Sinais normais de uso que não comprometem o desempenho do instrumento.
+
+  Perfeito para:
+  ✓ Estudantes de música
+  ✓ Músicos profissionais
+  ✓ Apresentações ao vivo
+  ✓ Gravações em home studio
+  ✓ Ensaios e prática diária
+
+  Aproveite esta oportunidade de adquirir um teclado Yamaha de alta qualidade por um preço acessível!
+
+listing_type_id: gold_special
+category_id: MLB2997
+
+attributes:
+  # Required attributes (required: true, catalog_required: true)
+  - id: BRAND
+    value_name: Yamaha
+  - id: MODEL
+    value_name: Portable Grand DGX
+
+  # Variation and picture defining attributes (allow_variations: true, defines_picture: true)
+  - id: COLOR
+    value_name: Prateado
+
+  # Standard attributes (no restrictive tags)
+  - id: KEYS_NUMBER
+    value_name: 88
+  - id: INCLUDES_PEDALS
+    value_id: "242085"  # Sim
+  - id: WITH_MIDI_INTERFACE
+    value_id: "242085"  # Sim
+  - id: INCLUDES_ACCESSORIES
+    value_id: "242085"  # Sim
+
+  # Multivalued attributes (multivalued: true) - use comma-separated values
+  - id: ACCESSORIES_INCLUDED
+    value_name: "Pedal sustain, Capa protetora, Cabo de alimentação"
+  - id: POWER_SUPPLY_TYPES
+    value_id: "49713698"  # Corrente doméstica
+
+  # Hidden attributes (hidden: true) - can be loaded via API
+  - id: DISPLAY_SCREEN
+    value_id: "7483312"  # LCD
+  - id: INPUT_OUTPUT_TERMINALS
+    value_name: "Entrada para microfone, Saída de fones de ouvido"
+  - id: SPEAKERS_NUMBER
+    value_name: 2
+  - id: ITEM_CONDITION
+    value_id: "2230581"  # Usado
+
+  # Variation allowing attributes (allow_variations: true)
+  - id: VOLTAGE
+    value_id: "39205163"  # 127/220V (bivolt)
+
+  # Product identifiers (conditional_required: true, variation_attribute: true)
+  # GTIN: Leave empty if not available and provide EMPTY_GTIN_REASON
+  - id: EMPTY_GTIN_REASON
+    value_id: "17055160"  # O produto não tem código cadastrado
+
+shipping:
+  mode: me2
+  free_shipping: false
+  local_pickup: true
+
+accepts_mercadopago: true

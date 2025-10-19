@@ -1,0 +1,65 @@
+version: "1.0"
+
+# Campos obrigatórios
+title: "JBL Fone de Ouvido Sem Fio Over-Ear Branco - Som Premium"
+price: 189.90
+available_quantity: 1
+condition: used
+
+# Campos opcionais
+description: |
+  Fone de ouvido JBL over-ear em excelente estado de conservação!
+
+  Características principais:
+  - Design over-ear confortável e ergonômico
+  - Cor branca elegante e minimalista
+  - Tecnologia sem fio Bluetooth para liberdade de movimento
+  - Fones de ouvido tipo over-ear para melhor conforto em sessões prolongadas
+  - Espuma almofadada no headband para suporte superior
+  - Acabamento premium com qualidade JBL
+
+  Perfeito para:
+  - Entretenimento e diversão
+  - Uso diário no trabalho ou estudo
+  - Sessões de música e áudio de alta qualidade
+  - Compatibilidade com smartphones, tablets e dispositivos Bluetooth
+
+  O produto está em ótimas condições de funcionamento. Ideal para quem busca um fone de qualidade com preço acessível!
+
+listing_type_id: gold
+
+category_id: MLB196208
+
+attributes:
+  - id: BRAND
+    value_name: JBL
+  - id: MODEL
+    value_name: Fone Over-Ear Bluetooth
+  - id: COLOR
+    value_name: Branco
+  - id: HEADPHONE_FORMAT
+    value_name: Over-ear
+  - id: IS_WIRELESS
+    value_name: Sim
+  - id: WITH_BLUETOOTH
+    value_name: Sim
+  - id: WITH_MICROPHONE
+    value_name: Sim
+  - id: IS_MONAURAL
+    value_name: Não
+  - id: PAIRS_NUMBER
+    value_name: 1
+  - id: MAIN_COLOR
+    value_id: 2450308
+    value_name: Branco
+  - id: GTIN
+    value_name: ""
+  - id: EMPTY_GTIN_REASON
+    value_id: "17055160"
+
+shipping:
+  mode: me1
+  free_shipping: false
+  local_pickup: false
+
+accepts_mercadopago: true

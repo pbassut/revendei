@@ -1,0 +1,131 @@
+title: 'MacBook Pro 16" Core i9 64GB RAM SSD 1TB Cinza Espacial'
+price: 6999.99
+available_quantity: 1
+condition: used
+
+description: |
+  MacBook Pro 16 polegadas (2019) em excelente estado de conservação! 
+
+  Uma máquina profissional poderosa ideal para designers, desenvolvedores, editores de vídeo e criadores de conteúdo que exigem o máximo desempenho.
+
+  🔥 Especificações Técnicas:
+  • Processador: Intel Core i9 8-Core de 2,4 GHz (9ª geração)
+  • Memória RAM: 64 GB DDR4 2667 MHz - perfeita para multitarefas pesadas
+  • Armazenamento: SSD de 1 TB (379 GB disponíveis) - velocidade extrema
+  • Placa Gráfica: Intel UHD Graphics 630 1536 MB
+  • Tela: Retina Display de 16 polegadas (3072 x 1920) - cores vibrantes e nitidez incrível
+  • Sistema Operacional: macOS Ventura 13.0.1
+
+  ✨ Destaques:
+  • Tela Retina com tecnologia True Tone
+  • Teclado retroiluminado para trabalhar em ambientes escuros
+  • Touch Bar para acesso rápido a ferramentas
+  • Touch ID para segurança e praticidade
+  • Webcam HD integrada
+  • Alto-falantes estéreo de alta qualidade
+  • Microfone embutido
+  • Bluetooth e Wi-Fi
+
+  💼 Perfeito para:
+  • Edição de vídeo em 4K
+  • Design gráfico e ilustração
+  • Desenvolvimento de software
+  • Produção musical
+  • Multitarefas exigentes
+
+  📦 Inclusos:
+  • MacBook Pro 16"
+  • Carregador original
+
+  ⚠️ Produto usado em bom estado, com sinais normais de uso. 100% funcional e testado!
+
+listing_type_id: gold_special
+category_id: MLB1652
+
+attributes:
+  - id: BRAND
+    value_name: Apple
+  - id: LINE
+    value_name: MacBook Pro
+  - id: MODEL
+    value_name: MacBook Pro 16-inch 2019
+  - id: ALPHANUMERIC_MODEL
+    value_name: A2141
+  - id: PROCESSOR_BRAND
+    value_id: "9344"
+    value_name: Apple
+  - id: PROCESSOR_LINE
+    value_name: Core i9
+  - id: PROCESSOR_MODEL
+    value_name: 8-Core Intel Core i9
+  - id: RAM_MEMORY_MODULE_TOTAL_CAPACITY
+    value_name: 64 GB
+  - id: SSD_DATA_STORAGE_CAPACITY
+    value_name: 1 TB
+  - id: OS_NAME
+    value_id: "7232871"
+    value_name: macOS
+  - id: OS_VERSION
+    value_name: Ventura
+  - id: DISPLAY_SIZE
+    value_name: 16 "
+  - id: DISPLAY_RESOLUTION
+    value_name: 3072 px x 1920 px
+  - id: DISPLAY_RESOLUTION_TYPE
+    value_id: "9607110"
+    value_name: Full HD
+  - id: WITH_TOUCH_SCREEN
+    value_id: "242084"
+    value_name: Não
+  - id: WITH_RETINA_DISPLAY
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_BACKLIGHT_KEYBOARD
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_WEBCAM
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_MICROPHONE
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_BLUETOOTH
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_HEADPHONES_OUTPUT
+    value_id: "242085"
+    value_name: Sim
+  - id: WITH_FINGERPRINT_READER
+    value_id: "242085"
+    value_name: Sim
+  - id: MAIN_COLOR
+    value_id: "2450294"
+    value_name: Cinza
+  - id: MAX_PROCESSOR_SPEED
+    value_name: 2.4 GHz
+  - id: RAM_MEMORY_TYPE
+    value_id: "83822"
+    value_name: DDR4
+  - id: RAM_MEMORY_SPEED
+    value_name: 2667 MHz
+  - id: INTEGRATED_GRAPHIC_CARD_BRAND
+    value_name: Intel
+  - id: INTEGRATED_GRAPHIC_CARD_MODEL
+    value_name: UHD Graphics 630
+  - id: VIDEO_MEMORY
+    value_name: 1.5 GB
+  - id: CORES_NUMBER
+    value_name: 8
+  - id: RELEASE_YEAR
+    value_name: 2019
+  - id: ITEM_CONDITION
+    value_id: "2230581"  # Usado
+  - id: GTIN
+    value_name: "0194252211304"  # MacBook Pro 16" 2019 typical GTIN
+
+shipping:
+  mode: me2
+  free_shipping: true
+  local_pickup: false
+
+accepts_mercadopago: true

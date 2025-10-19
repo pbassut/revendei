@@ -1,0 +1,92 @@
+# Required Fields
+title: "Cadeira Presidente Preta Escritório Giratória com Rodas"
+price: 299.90
+available_quantity: 1
+condition: used
+
+# Optional Fields
+description: |
+  Cadeira presidente ideal para quem busca conforto e praticidade no home office ou escritório!
+
+  Características principais:
+  - Design executivo elegante com acabamento preto
+  - Estrutura resistente com base giratória
+  - Encosto alto estofado proporcionando melhor apoio para as costas
+  - Braços fixos para maior conforto durante longas jornadas de trabalho
+  - Rodas para fácil movimentação
+  - Assento acolchoado com revestimento sintético
+
+  Perfeita para uso diário, oferecendo ergonomia e estilo para o seu ambiente profissional.
+
+  Estado de conservação:
+  - Produto usado com sinais de desgaste visível no revestimento (rachaduras no assento)
+  - Estrutura em boas condições
+  - Todas as funcionalidades preservadas (rodas, sistema giratório, ajuste de altura)
+
+  Ótima oportunidade para quem busca uma cadeira funcional com excelente custo-benefício!
+
+listing_type_id: free
+category_id: MLB193945
+
+attributes:
+  - id: BRAND
+    value_name: Genérica
+  - id: MODEL
+    value_name: Presidente
+  - id: OFFICE_CHAIR_TYPE
+    value_id: "13016812"
+  - id: COLOR
+    value_name: Preto
+    value_id: "52049"
+  - id: UPHOLSTERY_MATERIAL
+    value_name: Couro sintético
+    value_id: "570721"
+  - id: MAIN_COLOR
+    value_id: "2450295"
+  - id: BACKREST_HEIGHT
+    value_name: 55 cm
+  - id: SEAT_DEPTH
+    value_name: 45 cm
+  - id: OFFICE_CHAIR_WIDTH
+    value_name: 60 cm
+  - id: MAX_CHAIR_HEIGHT
+    value_name: 120 cm
+  - id: REQUIRES_ASSEMBLY
+    value_id: "242084"
+  - id: WITH_ADJUSTABLE_HEIGHT
+    value_id: "242085"
+  - id: WITH_ARMREST
+    value_id: "242085"
+  - id: WITH_RECLINING_BACKREST
+    value_id: "242084"
+  - id: WITH_WHEELS
+    value_id: "242085"
+  - id: WITH_LIGHTS
+    value_id: "242084"
+  - id: WITH_ADJUSTABLE_ARMREST
+    value_id: "242084"
+  - id: WITH_HEADREST
+    value_id: "242084"
+  - id: WITH_FOOTREST
+    value_id: "242084"
+  - id: IS_GAMER
+    value_id: "242084"
+  - id: IS_ERGONOMIC
+    value_id: "242084"
+  - id: IS_SWIVEL
+    value_id: "242085"
+  - id: EMPTY_GTIN_REASON
+    value_id: "17055160"
+  - id: GTIN
+    value_id: ""
+  - id: INCLUDES_ASSEMBLY_MANUAL
+    value_id: "242084"
+  - id: SALE_FORMAT
+    value_id: "1359391"
+
+shipping:
+  mode: me1
+  free_shipping: false
+  local_pickup: true
+
+accepts_mercadopago: true

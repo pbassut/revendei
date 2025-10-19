@@ -1,0 +1,4 @@
+chat:
+  quick_prompts:
+    product-identifier-agent:
+      - "Que produto é esse?"

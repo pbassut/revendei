@@ -1,0 +1,78 @@
+# MercadoLibre Product Configuration
+# This is an example configuration file for a product listing
+
+# Required Fields
+title: "iPhone 12 64GB Preto - Seminovo com Garantia"
+price: 2899.99
+available_quantity: 3
+condition: new # Options: new, used, refurbished
+
+# Optional Fields
+description: |
+  iPhone 12 em excelente estado de conservação.
+
+  Características:
+  - Tela Super Retina XDR de 6,1 polegadas
+  - Chip A14 Bionic
+  - Sistema de câmera dupla de 12 MP
+  - Gravação de vídeo 4K
+  - Resistente à água (IP68)
+
+  Acompanha:
+  - Aparelho iPhone 12
+  - Cabo USB-C para Lightning
+  - Documentação
+
+  Garantia de 90 dias contra defeitos de fabricação.
+
+# Listing type (optional)
+# Options: gold_special, gold_pro, gold_premium, free, bronze, silver
+listing_type_id: gold_special
+
+# Category ID (optional - will auto-detect if not provided)
+# category_id: MLB1055  # Celulares e Smartphones
+
+# Product Attributes (optional but recommended)
+attributes:
+  - id: BRAND
+    value_name: Apple
+  - id: MODEL
+    value_name: iPhone 12
+  - id: GTIN
+    value_name: "0194252030370" # Example iPhone 12 GTIN
+  - id: INTERNAL_MEMORY
+    value_name: 64 GB
+  - id: COLOR
+    value_name: Preto
+  - id: RAM
+    value_name: 4 GB
+  - id: OPERATING_SYSTEM
+    value_name: iOS
+  - id: SCREEN_SIZE
+    value_name: 6.1 polegadas
+  - id: ALPHANUMERIC_MODELS
+    value_name: A2172
+  - id: IS_DUAL_SIM
+    value_name: Não
+  - id: MANUFACTURER
+    value_name: Apple
+  - id: CARRIER
+    value_name: Desbloqueado
+
+# Shipping Configuration (optional)
+shipping:
+  mode: me2 # MercadoEnvios
+  free_shipping: true
+  local_pickup: false
+
+# Sale Terms (optional)
+sale_terms:
+  - id: WARRANTY_TYPE
+    value_name: Garantia do vendedor
+  - id: WARRANTY_TIME
+    value_name: 90 dias
+
+# Accept MercadoPago (optional, default is true)
+accepts_mercadopago: true
+# Video ID (optional - if you have a YouTube video)
+# video_id: YOUTUBE_VIDEO_ID

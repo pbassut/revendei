@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "personal": {
+      "type": "http",
+      "url": "http://localhost:12008/metamcp/personal/mcp"
+    }
+  }
+}

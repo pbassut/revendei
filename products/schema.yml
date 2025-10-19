@@ -1,0 +1,446 @@
+# MercadoLibre Product YAML Schema
+# This schema defines the structure for product configuration files
+# Place your product configurations in subdirectories with a product.yml file
+# Example: products/my-product/product.yml
+
+# Schema Version
+version: "1.0"
+schema_name: "MercadoLibre Product Configuration Schema"
+description: "Defines the structure for product listings on MercadoLibre marketplace"
+
+# Field Definitions
+fields:
+  # ============================
+  # REQUIRED FIELDS
+  # ============================
+
+  title:
+    type: string
+    required: true
+    max_length: 60
+    description: "Product title that will appear in the listing"
+    example: "iPhone 12 64GB Preto - Seminovo com Garantia"
+
+  price:
+    type: number
+    required: true
+    format: decimal(2)
+    min: 0.01
+    max: 999999.99
+    description: "Product price in BRL (Brazilian Real)"
+    example: 2899.99
+
+  available_quantity:
+    type: integer
+    required: true
+    min: 1
+    max: 999999
+    description: "Number of items available for sale"
+    example: 3
+
+  condition:
+    type: enum
+    required: true
+    description: "Physical condition of the product"
+    allowed_values:
+      - new # Novo
+      - used # Usado
+      - refurbished # Recondicionado
+    example: "new"
+
+  # ============================
+  # OPTIONAL FIELDS
+  # ============================
+
+  description:
+    type: string
+    required: false
+    format: multiline
+    max_length: 50000
+    description: |
+      Detailed product description with features, specifications, and included items.
+      Supports markdown formatting and multiple paragraphs using pipe (|) notation.
+    example: |
+      iPhone 12 em excelente estado de conservação.
+
+      Características:
+      - Tela Super Retina XDR de 6,1 polegadas
+      - Chip A14 Bionic
+
+  listing_type_id:
+    type: enum
+    required: false
+    default: "free"
+    description: "MercadoLibre listing type (affects visibility and features)"
+    allowed_values:
+      - gold_special # Clássico com exposição máxima
+      - gold_pro # Profissional
+      - gold_premium # Premium com benefícios extras
+      - gold # Padrão ouro
+      - silver # Padrão prata
+      - bronze # Padrão bronze
+      - free # Gratuito
+    example: "gold_special"
+
+  category_id:
+    type: string
+    required: false
+    pattern: "^MLB[0-9]+$"
+    description: "MercadoLibre category ID (auto-detected if not provided)"
+    example: "MLB1055"
+    note: "Will be automatically detected based on title and description if not provided"
+
+  video_id:
+    type: string
+    required: false
+    description: "YouTube video ID for product demonstration"
+    example: "YOUTUBE_VIDEO_ID"
+
+  accepts_mercadopago:
+    type: boolean
+    required: false
+    default: true
+    description: "Whether to accept MercadoPago payments"
+    example: true
+
+# ============================
+# COMPLEX STRUCTURES
+# ============================
+
+complex_fields:
+  attributes:
+    type: array
+    required: false
+    description: |
+      Product-specific attributes based on category.
+      IMPORTANT: Each attribute can use value_name (free text) OR value_id (from MercadoLibre's values).
+      For multivalued attributes, use comma-separated strings, NOT arrays.
+    item_structure:
+      id:
+        type: string
+        required: true
+        description: "MercadoLibre attribute ID"
+        examples:
+          - BRAND # Marca (required for most categories)
+          - MODEL # Modelo (required for most categories)
+          - GTIN # Código de barras global (conditionally or strictly required depending on category)
+          - EMPTY_GTIN_REASON # Reason for missing GTIN (NOT accepted by all categories - e.g., MLB1652)
+          - COLOR # Cor (may allow variations)
+          - SIZE # Tamanho
+          - INTERNAL_MEMORY # Memória interna
+          - RAM # Memória RAM
+          - PROCESSOR_TYPE # Tipo de processador
+          - OPERATING_SYSTEM # Sistema operacional
+          - SCREEN_SIZE # Tamanho da tela
+          - STORAGE_TYPE # Tipo de armazenamento
+          - SSD_CAPACITY # Capacidade SSD
+          - KEYS_NUMBER # Número de teclas (teclados)
+          - INCLUDES_PEDALS # Inclui pedais (boolean)
+          - WITH_MIDI_INTERFACE # Com interface MIDI (boolean)
+          - ACCESSORIES_INCLUDED # Acessórios incluídos (multivalued - use comma-separated)
+          - INPUT_OUTPUT_TERMINALS # Terminais de entrada/saída (multivalued - use comma-separated)
+          - VOLTAGE # Voltagem (allows variations)
+          - ALPHANUMERIC_MODELS # Modelos alfanuméricos
+          - IS_DUAL_SIM # É dual SIM
+          - MANUFACTURER # Fabricante
+          - CARRIER # Operadora
+          - PRODUCT_TYPE # Tipo de produto
+      value_name:
+        type: string
+        required: false
+        description: |
+          Free text value for this attribute.
+          For multivalued attributes: use comma-separated string like "Value1, Value2, Value3"
+          NOT an array format like ["Value1", "Value2"]
+        example: "Apple"
+      value_id:
+        type: string
+        required: false
+        description: |
+          MercadoLibre's predefined value ID (when attribute has fixed values).
+          Common IDs:
+          - "242084" = Não (No)
+          - "242085" = Sim (Yes)
+          - "17055160" = Product has no registered code (for EMPTY_GTIN_REASON)
+          - "2230581" = Used (for ITEM_CONDITION)
+        note: "Use EITHER value_name OR value_id, not both (except in rare cases)"
+    examples:
+      - id: BRAND
+        value_name: Apple
+      - id: MODEL
+        value_name: iPhone 12
+      - id: INCLUDES_PEDALS
+        value_id: "242085" # Sim
+      - id: ACCESSORIES_INCLUDED
+        value_name: "Pedal sustain, Capa protetora, Cabo de alimentação" # Multivalued
+      - id: GTIN
+        value_name: "7891234567890" # For categories that accept GTIN
+      - id: EMPTY_GTIN_REASON
+        value_id: "17055160" # Only for categories that accept this instead of GTIN
+
+  shipping:
+    type: object
+    required: false
+    description: "Shipping configuration"
+    properties:
+      mode:
+        type: enum
+        required: true
+        description: "Shipping mode"
+        allowed_values:
+          - me2 # MercadoEnvios Full
+          - me1 # MercadoEnvios
+          - custom # Personalizado
+          - not_specified # Não especificado
+        default: "me2"
+        example: "me2"
+      free_shipping:
+        type: boolean
+        required: false
+        default: false
+        description: "Whether to offer free shipping"
+        example: true
+      local_pickup:
+        type: boolean
+        required: false
+        default: false
+        description: "Whether buyer can pick up locally"
+        example: true
+    example:
+      mode: me2
+      free_shipping: true
+      local_pickup: false
+
+  sale_terms:
+    type: array
+    required: false
+    description: "Terms and conditions of sale"
+    item_structure:
+      id:
+        type: string
+        required: true
+        description: "Sale term identifier"
+        examples:
+          - WARRANTY_TYPE # Tipo de garantia
+          - WARRANTY_TIME # Tempo de garantia
+          - CONDITION # Condição do produto
+        example: "WARRANTY_TYPE"
+      value_name:
+        type: string
+        required: true
+        description: "Value for the sale term"
+        example: "Garantia do vendedor"
+    example:
+      - id: WARRANTY_TYPE
+        value_name: "Garantia do vendedor"
+      - id: WARRANTY_TIME
+        value_name: "90 dias"
+
+# ============================
+# VALIDATION RULES
+# ============================
+
+validation_rules:
+  - name: "Title Length"
+    description: "Title must be between 10 and 60 characters"
+    field: title
+    rule: "length >= 10 AND length <= 60"
+
+  - name: "Price Range"
+    description: "Price must be positive and reasonable"
+    field: price
+    rule: "value > 0 AND value < 1000000"
+
+  - name: "Quantity Limit"
+    description: "Quantity must be at least 1"
+    field: available_quantity
+    rule: "value >= 1"
+
+  - name: "Description Quality"
+    description: "Description should be detailed (recommended minimum 100 characters)"
+    field: description
+    rule: "length >= 100"
+    severity: "warning"
+
+  - name: "Free Shipping Price"
+    description: "Consider free shipping for items over R$ 79"
+    fields: [price, shipping.free_shipping]
+    rule: "IF price >= 79 THEN shipping.free_shipping SHOULD BE true"
+    severity: "suggestion"
+
+  - name: "GTIN Requirement"
+    description: "GTIN handling varies by category"
+    field: attributes
+    rule: |
+      For notebooks (MLB1652): MUST have actual GTIN value
+      For other categories: Can use GTIN OR EMPTY_GTIN_REASON
+    severity: "error"
+    note: "Category MLB1652 strictly enforces GTIN - no exceptions"
+
+# ============================
+# ATTRIBUTE TAGS AND RULES
+# ============================
+
+attribute_tags:
+  description: |
+    MercadoLibre attributes have tags that affect how they should be handled.
+    Understanding these tags is crucial for proper product listing.
+
+  tags:
+    required:
+      description: "Attribute MUST be provided for traditional listings"
+      action: "Always include these attributes"
+
+    catalog_required:
+      description: "Required when listing to the catalog"
+      action: "Include when doing catalog listing"
+
+    conditional_required:
+      description: "Required under certain conditions (like GTIN for certain categories)"
+      action: "Provide the attribute OR an exception reason (like EMPTY_GTIN_REASON)"
+      warning: |
+        IMPORTANT: Some categories STRICTLY require the actual value and do NOT accept exception reasons.
+        Example: Notebooks (MLB1652) requires actual GTIN - EMPTY_GTIN_REASON is NOT accepted.
+
+    multivalued:
+      description: "Attribute accepts multiple values"
+      format: "Use comma-separated string: 'Value1, Value2, Value3'"
+      warning: "Do NOT use array format ['Value1', 'Value2']"
+
+    hidden:
+      description: "Not shown in sales flow but can be loaded via API"
+      action: "Can include these attributes via API"
+
+    read_only:
+      description: "Cannot be modified by sellers"
+      action: "Do NOT include these attributes"
+
+    allow_variations:
+      description: "Attribute can vary between product variations"
+      examples: ["COLOR", "SIZE", "VOLTAGE"]
+
+    defines_picture:
+      description: "Attribute determines which product image to show"
+      examples: ["COLOR"]
+
+    variation_attribute:
+      description: "Can have different values per variation"
+      examples: ["GTIN", "SELLER_SKU"]
+
+  common_issues:
+    - issue: "GTIN missing for used products"
+      solution: "Add EMPTY_GTIN_REASON with value_id '17055160'"
+      warning: "Some categories (e.g., MLB1652 notebooks) REQUIRE actual GTIN and don't accept EMPTY_GTIN_REASON"
+
+    - issue: "GTIN strictly required for notebooks (MLB1652)"
+      solution: "Must provide actual GTIN value - EMPTY_GTIN_REASON not accepted"
+      example: "Use actual product GTIN like '0194252211304' for MacBook Pro"
+
+    - issue: "Multivalued attribute format error"
+      solution: "Use comma-separated string, not array"
+
+    - issue: "Warranty field deprecated"
+      solution: "Use sale_terms with WARRANTY_TYPE and WARRANTY_TIME instead"
+
+# ============================
+# CATEGORY-SPECIFIC ATTRIBUTES
+# ============================
+
+category_attributes:
+  smartphones:
+    category_ids: ["MLB1055"]
+    required_attributes:
+      - BRAND
+      - MODEL
+      - INTERNAL_MEMORY
+      - RAM
+      - COLOR
+    conditional_required:
+      - GTIN # Or provide EMPTY_GTIN_REASON
+    recommended_attributes:
+      - OPERATING_SYSTEM
+      - SCREEN_SIZE
+      - CARRIER
+
+  notebooks:
+    category_ids: ["MLB1652"]
+    required_attributes:
+      - BRAND
+      - MODEL
+      - PROCESSOR_TYPE
+      - RAM
+      - STORAGE_TYPE
+    strictly_required:
+      - GTIN # MUST provide actual GTIN - EMPTY_GTIN_REASON NOT accepted for this category
+    recommended_attributes:
+      - SSD_CAPACITY
+      - SCREEN_SIZE
+      - OPERATING_SYSTEM
+      - COLOR
+    notes: |
+      WARNING: Category MLB1652 has strict GTIN enforcement.
+      You MUST provide an actual GTIN value - EMPTY_GTIN_REASON will be rejected.
+      For Apple products, GTINs typically start with 0194252...
+
+  musical_instruments:
+    category_ids: ["MLB1182", "MLB6679", "MLB2997"] # Added MLB2997 for keyboards
+    required_attributes:
+      - BRAND
+      - MODEL
+    conditional_required:
+      - GTIN # Or provide EMPTY_GTIN_REASON
+    recommended_attributes:
+      - COLOR
+      - KEYS_NUMBER # Updated from NUM_KEYS
+      - INCLUDES_PEDALS
+      - WITH_MIDI_INTERFACE
+      - ACCESSORIES_INCLUDED # Updated from INCLUDED_ACCESSORIES
+      - VOLTAGE
+
+# ============================
+# EXAMPLES
+# ============================
+
+examples:
+  complete:
+    description: "Full product configuration with all features"
+    content: |
+      # Required Fields
+      title: "iPhone 12 64GB Preto - Seminovo com Garantia"
+      price: 2899.99
+      available_quantity: 3
+      condition: used
+
+      # Optional Fields
+      description: |
+        iPhone 12 em excelente estado de conservação.
+
+        Características:
+        - Tela Super Retina XDR de 6,1 polegadas
+        - Chip A14 Bionic
+
+      # warranty field is deprecated - use sale_terms instead
+      listing_type_id: gold_special
+      category_id: MLB1055
+
+      attributes:
+        - id: BRAND
+          value_name: Apple
+        - id: MODEL
+          value_name: iPhone 12
+        - id: EMPTY_GTIN_REASON
+          value_id: "17055160"  # Product has no registered code (for used items)
+
+      shipping:
+        mode: me2
+        free_shipping: true
+        local_pickup: false
+
+      sale_terms:
+        - id: WARRANTY_TYPE
+          value_name: "Garantia do vendedor"
+        - id: WARRANTY_TIME
+          value_name: "90 dias"
+
+      accepts_mercadopago: true
+      video_id: "abc123xyz"
